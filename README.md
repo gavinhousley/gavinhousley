@@ -1,45 +1,29 @@
-# Hi there, I'm Gavin! 👋
+## Hi, I'm Gavin
 
-I've just finished working my way through a **JavaScript Full-stack bootcamp**, building up my coding muscles one project at a time. I've also dipped my toes into **Python**, and I'm excited to see where these skills take me.
+I build software for the parts of creative businesses that sit behind the shop window: production, stock, labels, catalogues.
 
-## What I'm About
+Before I wrote code I spent **six years as Head of Production at an ethical womenswear brand**, running factory orders, sampling, Shopify and shipments between Türkiye, the UK and Japan, and **ten years as Head of Fiction at Foyles**, leading a team of eight. In 2026 I completed the Northcoders full-stack JavaScript bootcamp. I'm happiest building tools that save real people real time.
 
-I'm drawn to projects that blend technology with creativity. My interests span **art, design, fashion, music, and books**,  basically anything that makes me curious, from Einstein's theories to the evolution of the Holy Grail myth. I love the idea of building things at the intersection of different worlds..
+### Featured: [Garment SKU Label Maker](https://gavinhousley.com/labels/)
 
-## Tech Stack
+A free web app that turns a clothing production order into printed SKU labels on Avery sheets. It's a rebuild of a tool I wrote as Head of Production, which cut a three-day job to three hours.
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+React · jsPDF · Vitest · runs entirely in the browser
+**[Try it](https://gavinhousley.com/labels/)** · [Code](https://github.com/gavinhousley/garment-label-maker)
 
-## What I'm Learning
+### Other things I've built
 
-Languages:  JavaScript, using Node.js and browsers as environment. Python
-Testing:  TDD (Test Driven Development), Jest
-Back-end:  SQL, PSQL, Seeding, Migration
-Hosting:  Cloudflare, Netlify, Supabase, Render
-Other: Paired programming, technical communication, SDL, Agile and Scrum Methodologies, Adobe: Photoshop, Illustrator, Logic X, Shopify
+- **[One Hundred Books](https://onehundredbooks.org)**: a React site for the Norwegian Book Club's 100 greatest books, with a Leaflet map of where each one comes from. ([code](https://github.com/gavinhousley/one-hundred-books))
+- **[I Ching](https://gavinhousley.com/iching/index.html)**: a companion to the Book of Changes in vanilla HTML, CSS and JavaScript, with a coin-throw modelled on the yarrow stalk method.
+- **[alinameyer.com](https://alinameyer.com)**: a site for a client's ADHD coaching business.
+- **[NC News](https://gavins-northcoders-news.netlify.app)**: a full-stack news app with a REST API built test-first (Node, Express, PostgreSQL, React).
 
-## Currently
+### What I work with
 
-📚 **Reading:** *The Grail Legend* by Emma Jung and Marie-Louise von Franz  
-🎵 **Listening to:** Selected Ambient Works II by Aphex Twin 
-💻 **Working on:** Polishing my portfolio site and bootcamp projects  
-🌱 **Exploring:** React and responsive design patterns
+**JavaScript** (React, Node, Express) · **Python** · **PostgreSQL** · Jest and Vitest, test-driven · Shopify · Netlify, Render, Supabase · Photoshop and Illustrator
 
-## What's Next
+### Away from the keyboard
 
-I'm looking forward to creating projects that pull from my diverse interests and collaborating with others who are equally curious about the world. Whether it's a music visualization tool, a digital art experiment, or something I haven't even thought of yet.
+I make music as Sicamore, sew and pattern-cut clothes, and carve lino prints.
 
-## Let's Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/gavinhousley)
-- 🎨 [Portfolio](https://www.gavinhousley.com)
-- 📫 Reach me at: gavinhousley@gmail.com
-
----
-
-*Currently taking it one Error code at a time* 🐛
+📫 [gavinhousley.com](https://gavinhousley.com) · [LinkedIn](https://www.linkedin.com/in/gavinhousley) · gavinhousley@gmail.com
